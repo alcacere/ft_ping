@@ -2,3 +2,6 @@
 docs/
 *.o
 *.swap
+vm/.vagrant/
+vm/packer/output/
+packer_cache/
